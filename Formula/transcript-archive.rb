@@ -8,18 +8,18 @@ class TranscriptArchive < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/transcript-archive-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/transcript-archive-0.1.0-aarch64-darwin.tar.zst"
       sha256 "9ed7630d8a07370215b842498b56d79c10b20a9340d7da919176f0c477a651a9"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/transcript-archive-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/transcript-archive-0.1.0-x86_64-linux.tar.zst"
       sha256 "ea255c29207bec2cb0d95c6e4e6155bd03b6077080244b8536c1615de366b8f2"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/transcript-archive-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/transcript-archive-0.1.0-aarch64-linux.tar.zst"
       sha256 "2ac43d6d5770da80f17ce5903b69b46536d3b06e376b745adc46e4115f4880c3"
     end
   end
