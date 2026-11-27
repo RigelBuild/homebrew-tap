@@ -8,18 +8,18 @@ class TerraformProviderGoogleworkspace < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/terraform-provider-googleworkspace-0.10.1-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/terraform-provider-googleworkspace-0.10.1-aarch64-darwin.tar.zst"
       sha256 "aebecf8d95f9c7eb742d44c328f3896f4eace5cd574b0899a06c88e20592a5e1"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/terraform-provider-googleworkspace-0.10.1-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/terraform-provider-googleworkspace-0.10.1-x86_64-linux.tar.zst"
       sha256 "be763c430414ebaabc552978e3c64ba1c0abb1cc94443965a0bf439c003707bc"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/terraform-provider-googleworkspace-0.10.1-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/terraform-provider-googleworkspace-0.10.1-aarch64-linux.tar.zst"
       sha256 "87eea87bea5ef38a3f99ee18d855dbfe2f37d5dbf36fd76aaeeb9a1c765d430d"
     end
   end

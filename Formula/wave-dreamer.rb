@@ -8,18 +8,18 @@ class WaveDreamer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/wave-dreamer-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/wave-dreamer-0.4.0-aarch64-darwin.tar.zst"
       sha256 "6374be3522082b7c896e03e437696842f1d3e86ed09cf04849786496339c2b50"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/wave-dreamer-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/wave-dreamer-0.4.0-x86_64-linux.tar.zst"
       sha256 "1115a7a15883841d9463aa68b2e9b7cb34db8e4dd778f547715f70330b1f24e6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/wave-dreamer-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/wave-dreamer-0.4.0-aarch64-linux.tar.zst"
       sha256 "229422b06bbb05650e672d2f22b801a996ba1853a4109e0d4a03ea7dceff092b"
     end
   end

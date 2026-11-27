@@ -8,18 +8,18 @@ class Devenv < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/devenv-2.4.1-rigel.1-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/devenv-2.4.1-rigel.1-aarch64-darwin.tar.zst"
       sha256 "4b2f45955e16d0d0061dcd78ff9c7a7473837e626d973c16ba3266365595d32d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/devenv-2.4.1-rigel.1-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/devenv-2.4.1-rigel.1-x86_64-linux.tar.zst"
       sha256 "067a743943abf6f553c8ac9bdd928b86f83e1b82dd4ea15b1eb5ec39beae0c46"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-235/devenv-2.4.1-rigel.1-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-236/devenv-2.4.1-rigel.1-aarch64-linux.tar.zst"
       sha256 "fddc9bd778fbbb2ba61137059a691c3f5c818be8ea5c2f72ea702d17241379f4"
     end
   end
