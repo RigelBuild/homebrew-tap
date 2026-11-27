@@ -8,18 +8,18 @@ class RigelBackupSync < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/rigel-backup-sync-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/rigel-backup-sync-0.4.0-aarch64-darwin.tar.zst"
       sha256 "cbfb8e1d694ae9270e75b1d2c6b767217e6ce1600c363d9563fe3e63d5e4b96b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/rigel-backup-sync-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/rigel-backup-sync-0.4.0-x86_64-linux.tar.zst"
       sha256 "d47883c206b975ed960b9ac6977ed03d41ace2032417b297fd6e79a899792664"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-237/rigel-backup-sync-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/rigel-backup-sync-0.4.0-aarch64-linux.tar.zst"
       sha256 "81c966de0549368d76ced563d32f402f7c6a4734395a2577dd638cc8898bab5a"
     end
   end
