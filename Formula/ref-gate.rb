@@ -8,18 +8,18 @@ class RefGate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/ref-gate-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ref-gate-0.4.0-aarch64-darwin.tar.zst"
       sha256 "42d2642fc68c98e4dab7b663de0296bad28f61269f3cc4c77593cc133ec48d49"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/ref-gate-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ref-gate-0.4.0-x86_64-linux.tar.zst"
       sha256 "81f4f504310ac686bf3da5eace28578c7f470e83aa14c90af28037d6c4fe37e6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/ref-gate-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ref-gate-0.4.0-aarch64-linux.tar.zst"
       sha256 "bc438030e99d53c223728110c3a7b7dd5c2ce7bdb94197fff81f033c9c844f3d"
     end
   end

@@ -8,18 +8,18 @@ class Nix2container < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/nix2container-1.1.0-rigel.2-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/nix2container-1.1.0-rigel.2-aarch64-darwin.tar.zst"
       sha256 "82d33bbab4a228a4457f8e5a374f1f36bce800f0b6070519868056257adfdd3a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/nix2container-1.1.0-rigel.2-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/nix2container-1.1.0-rigel.2-x86_64-linux.tar.zst"
       sha256 "ecc76ebefdec596e65c2dd9a186ad62bc7258f6ecaaa7b141c7dcde6a43b03b6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/nix2container-1.1.0-rigel.2-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/nix2container-1.1.0-rigel.2-aarch64-linux.tar.zst"
       sha256 "28b0eee530e6e5d749c60251eecc5f8ab6688ac2b53e7959a533fefed20b4867"
     end
   end

@@ -8,15 +8,19 @@ class CaddyCloudflare < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/caddy-cloudflare-2.11.9-aarch64-darwin.tar.zst"
-      sha256 "79f5a0474276c8187e0c2a959518b77209ec8b54269496711ce7aa88b8c658a9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/caddy-cloudflare-2.11.9-aarch64-darwin.tar.zst"
+      sha256 "02ef46575181c514781ae720a9fad06c0b5f256681c05abd7a108c03d943f24f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/caddy-cloudflare-2.11.9-x86_64-linux.tar.zst"
-      sha256 "55e28f4f27286c7f74a40bc3847e0948a1cec2b816d5c9da72d1d53b30a39f86"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/caddy-cloudflare-2.11.9-x86_64-linux.tar.zst"
+      sha256 "e2622484cce969eefb53111087cd9bf86511220eb3793dfb93a3060f687aa084"
+    end
+    on_arm do
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/caddy-cloudflare-2.11.9-aarch64-linux.tar.zst"
+      sha256 "2ea9c7a3493632845dcca51765789bc585dc5e03839ad32d2129685dc0be4465"
     end
   end
 

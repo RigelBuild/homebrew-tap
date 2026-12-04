@@ -8,18 +8,18 @@ class DlList < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/dl-list-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/dl-list-0.4.0-aarch64-darwin.tar.zst"
       sha256 "0cb1a42bba31d8eb05fcfdef2288bae4c519649dbf695bc1f13573e56aecdfe2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/dl-list-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/dl-list-0.4.0-x86_64-linux.tar.zst"
       sha256 "8a88bdf63a60803a953d96b0170ec57107d6aa95f3d25b80d2ec18ab32c08574"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261127-238/dl-list-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/dl-list-0.4.0-aarch64-linux.tar.zst"
       sha256 "9ac6a126e45525c788a9940514de9a2bd4f0a72022067e655e03076e1632016f"
     end
   end
