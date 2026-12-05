@@ -8,18 +8,18 @@ class SshOrphanReap < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ssh-orphan-reap-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/ssh-orphan-reap-0.4.0-aarch64-darwin.tar.zst"
       sha256 "13a95809e62bca82653dbce1ee1a3efbcddbb76ccae6edb7f436467c04eb7e70"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ssh-orphan-reap-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/ssh-orphan-reap-0.4.0-x86_64-linux.tar.zst"
       sha256 "71e83cb7623fa545b028fdc6943d3ee3d237b3a81a1971254a476cd8c92860de"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/ssh-orphan-reap-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/ssh-orphan-reap-0.4.0-aarch64-linux.tar.zst"
       sha256 "c9990d32b09ad35c576b1422811c9fd0afc1a68091b136fc897b8a86be651c91"
     end
   end

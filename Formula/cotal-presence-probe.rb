@@ -8,18 +8,18 @@ class CotalPresenceProbe < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/cotal-presence-probe-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/cotal-presence-probe-0.1.0-aarch64-darwin.tar.zst"
       sha256 "b1f1eae0348a65f6a7288dd916bc29bcbdea82bcacf5deadc7e0256ef8f33c21"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/cotal-presence-probe-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/cotal-presence-probe-0.1.0-x86_64-linux.tar.zst"
       sha256 "84014573c7ad0edb6f1ae04be743cd97313728db4efeefdce5b81c45cf7959a1"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261204-251/cotal-presence-probe-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/cotal-presence-probe-0.1.0-aarch64-linux.tar.zst"
       sha256 "2590e10c740e58626aa8f2bec06b70ae0d2adae4cbc72330cd66014d4484a9e8"
     end
   end
