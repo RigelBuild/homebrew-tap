@@ -8,19 +8,19 @@ class MemSampler < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/mem-sampler-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "51aed929e01f4b38ad81720bce25de2681c5d554129d4c9bf40886e8decd20f7"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/mem-sampler-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "15e7d9fcd569ed71499993107dec22a4632084d6b1a9a9c1a9104bfc9e7df382"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/mem-sampler-0.1.0-x86_64-linux.tar.zst"
-      sha256 "3bde5e9dee869a8a6f67a2af836913c600ddc1120e0f700cf0612e330c7ff52b"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/mem-sampler-0.1.0-x86_64-linux.tar.zst"
+      sha256 "4103e53b5b6c504f0abcc82d8f046d6819ec86caee83e133c9309213f20d3225"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/mem-sampler-0.1.0-aarch64-linux.tar.zst"
-      sha256 "c3af016008967ebc75a3d0c80c941ec29cde327c6f8bc75bac9580d731a95253"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/mem-sampler-0.1.0-aarch64-linux.tar.zst"
+      sha256 "312d74b6f80483828544b4bd2a2d73dfd079b1dca50df2c1c7b1a329afd4aef2"
     end
   end
 

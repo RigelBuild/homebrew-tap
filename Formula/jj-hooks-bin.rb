@@ -8,18 +8,18 @@ class JjHooksBin < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/jj-hooks-bin-0.7.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/jj-hooks-bin-0.7.0-aarch64-darwin.tar.zst"
       sha256 "8bd92620060545dd4d6a2c650e2afe9d513c75b98ba6969a5037ad692b50cc93"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/jj-hooks-bin-0.7.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/jj-hooks-bin-0.7.0-x86_64-linux.tar.zst"
       sha256 "07ae26e6e9f366e47cfa916a761b4e4b101bc364784b4661686ff7f662982912"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/jj-hooks-bin-0.7.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/jj-hooks-bin-0.7.0-aarch64-linux.tar.zst"
       sha256 "9f8a21ff89e2b854a7b78401fba8ec88057b443fb4ed496a42982ec566b663f9"
     end
   end

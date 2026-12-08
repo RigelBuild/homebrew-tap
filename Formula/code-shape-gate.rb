@@ -8,19 +8,19 @@ class CodeShapeGate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/code-shape-gate-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "7cb0c554dac1123a9522c6fd4061361f4e33770d831cd1a60b2acb80777812a3"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/code-shape-gate-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "f3fd31534522f1a0529e9e776e2e57947961191c027c009be5aeb0f411e8e577"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/code-shape-gate-0.4.0-x86_64-linux.tar.zst"
-      sha256 "728ac65066fa00ca1399b8316d7911dfdb0f0cdab5e86243ce9a91451ee81e59"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/code-shape-gate-0.4.0-x86_64-linux.tar.zst"
+      sha256 "9df0cc4a9b3c2a01496ab5feefd2ab5d337aea66d4d1be12c4a91334158d496d"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261205-252/code-shape-gate-0.4.0-aarch64-linux.tar.zst"
-      sha256 "7a8f27f4602a2805bf9809d7e223f53d6b368173b037a37f6a21ddd8a49d444e"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/code-shape-gate-0.4.0-aarch64-linux.tar.zst"
+      sha256 "d20808b57ef96e6c24beaa1692716292b4f096f7e4f41b844b1800293be4c122"
     end
   end
 
