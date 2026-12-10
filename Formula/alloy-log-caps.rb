@@ -8,18 +8,18 @@ class AlloyLogCaps < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/alloy-log-caps-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/alloy-log-caps-0.1.0-aarch64-darwin.tar.zst"
       sha256 "96138a6e1f70493239d293c2f6373890e811f443abedf4d035efbd4897bf7b66"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/alloy-log-caps-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/alloy-log-caps-0.1.0-x86_64-linux.tar.zst"
       sha256 "556457c0fe4a7497fef5e8c47f7183c5fe6c54abda6193cc099dea3ef983e249"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/alloy-log-caps-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/alloy-log-caps-0.1.0-aarch64-linux.tar.zst"
       sha256 "bc37c671c07c058fdbe61da667b889b6f3d1ce36910a0e7a193bf6d5dc20e515"
     end
   end

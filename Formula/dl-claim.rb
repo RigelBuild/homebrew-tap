@@ -8,18 +8,18 @@ class DlClaim < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/dl-claim-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/dl-claim-0.4.0-aarch64-darwin.tar.zst"
       sha256 "448f19c6c6d596111a7072e25b9d12863cd90553d371fad59ab3a99c552b61fa"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/dl-claim-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/dl-claim-0.4.0-x86_64-linux.tar.zst"
       sha256 "f2d39234238588b92ea5524920bd738ee27322277c2f8ddf4ac0b23e3659f77b"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/dl-claim-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/dl-claim-0.4.0-aarch64-linux.tar.zst"
       sha256 "c693c0b947b64e46de657a882f60749cd274d9bbec8bcf8a177223a014978692"
     end
   end

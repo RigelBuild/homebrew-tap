@@ -8,18 +8,18 @@ class NixSwitch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/nix-switch-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/nix-switch-0.4.0-aarch64-darwin.tar.zst"
       sha256 "a43cf2eeea5c7fff9166d1091cbfa39f4101a007a7f798b9e90efa52689ebeed"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/nix-switch-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/nix-switch-0.4.0-x86_64-linux.tar.zst"
       sha256 "3ded0e53c73f9d595989098d0c09364e0e929285d7f49d514033bc47e6629f44"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/nix-switch-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/nix-switch-0.4.0-aarch64-linux.tar.zst"
       sha256 "c985fa3331e61a7be427e497c9aa6e768b37e4022ae7c2d7759a1cdb95f2a37f"
     end
   end
