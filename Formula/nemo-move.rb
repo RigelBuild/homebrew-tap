@@ -8,18 +8,18 @@ class NemoMove < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/nemo-move-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/nemo-move-0.1.0-aarch64-darwin.tar.zst"
       sha256 "7955a8949d0ceed4d4a7870bc394cfb61ece5d9b537179a8ddced8d497605542"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/nemo-move-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/nemo-move-0.1.0-x86_64-linux.tar.zst"
       sha256 "ab9af54cc21a1ebb71ab1a36a809779206810193c94abf2f354d0ccb007e43af"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/nemo-move-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/nemo-move-0.1.0-aarch64-linux.tar.zst"
       sha256 "8d15c92752f7155773f90256067fdb03b67cfe74a0830fa41100db95f4032d36"
     end
   end

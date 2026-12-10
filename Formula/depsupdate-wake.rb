@@ -8,18 +8,18 @@ class DepsupdateWake < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/depsupdate-wake-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/depsupdate-wake-0.4.0-aarch64-darwin.tar.zst"
       sha256 "6f6c053b552a6996880a0f7de1b10b549ba888847baba1a2a725e733d35254ae"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/depsupdate-wake-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/depsupdate-wake-0.4.0-x86_64-linux.tar.zst"
       sha256 "b120981907e2af2f9bebcd557a55424ef6fe7ff91b12dc00ff61564b31ed3ce0"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/depsupdate-wake-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/depsupdate-wake-0.4.0-aarch64-linux.tar.zst"
       sha256 "c1d4a69a2410f95d212416d94b88bbd64b0098d209f7f4864f8e58fb64011adb"
     end
   end

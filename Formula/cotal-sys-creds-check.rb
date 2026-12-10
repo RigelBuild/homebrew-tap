@@ -8,18 +8,18 @@ class CotalSysCredsCheck < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/cotal-sys-creds-check-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/cotal-sys-creds-check-0.4.0-aarch64-darwin.tar.zst"
       sha256 "f65b5719fc2de1cf1c7066110be97c3190f6ead0f71bf8d7d10e58f52c1d19bc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/cotal-sys-creds-check-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/cotal-sys-creds-check-0.4.0-x86_64-linux.tar.zst"
       sha256 "b3f353497ca2c7b979816d217d6a2ecc86a880d0cf32b82cdff752226d2a1832"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/cotal-sys-creds-check-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/cotal-sys-creds-check-0.4.0-aarch64-linux.tar.zst"
       sha256 "3bd6f4675f579013c2523d4064c49811caf47e79be084ccfa74116ec2b1f7fee"
     end
   end

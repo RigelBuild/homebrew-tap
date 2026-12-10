@@ -8,18 +8,18 @@ class RjcGatesGc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/rjc-gates-gc-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/rjc-gates-gc-0.1.0-aarch64-darwin.tar.zst"
       sha256 "a93d4f9e3bcfa452d12cd5bb316bce06affb7def7503bfef99d43e85f840b9cc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/rjc-gates-gc-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/rjc-gates-gc-0.1.0-x86_64-linux.tar.zst"
       sha256 "9a4062d62aa0ee3388cbf0af4ace9cf2cb55a96031a53852fec626101279900e"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261208-264/rjc-gates-gc-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-271/rjc-gates-gc-0.1.0-aarch64-linux.tar.zst"
       sha256 "3757e33df04e2e21f92bb216e444758e95ca8da90ab5264f62a166e100691b6d"
     end
   end
