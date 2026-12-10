@@ -8,18 +8,18 @@ class LengthGate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/length-gate-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/length-gate-0.4.0-aarch64-darwin.tar.zst"
       sha256 "47a6a7960414afa5dae4bc56c3a6abaf996afba2bab1c62cb3bc5b2baea37377"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/length-gate-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/length-gate-0.4.0-x86_64-linux.tar.zst"
       sha256 "e4d2dcce900ef10a2965251fbc75174d8208c7af676aa9e0de82a8f8167da9fc"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/length-gate-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/length-gate-0.4.0-aarch64-linux.tar.zst"
       sha256 "8dc93b9d5b7bae247edbbd5e76ef6e8bd65f3970c951325ba4641cb5cb15b5d4"
     end
   end

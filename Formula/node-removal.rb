@@ -8,18 +8,18 @@ class NodeRemoval < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/node-removal-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/node-removal-0.1.0-aarch64-darwin.tar.zst"
       sha256 "827ff1acd7de945d851bf8ef53afceba5b951b8ad1ec1a93a4a7d0df7350f473"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/node-removal-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/node-removal-0.1.0-x86_64-linux.tar.zst"
       sha256 "846ebf63541fea8e53effe2db503767475f2c8b91de6831f7e916115436d2950"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-274/node-removal-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-275/node-removal-0.1.0-aarch64-linux.tar.zst"
       sha256 "d8754b588aeb496e9c08057f262d9106bfc257193324c30c9278031a14ff9f3d"
     end
   end
