@@ -8,18 +8,18 @@ class GhRoute < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/gh-route-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/gh-route-0.4.0-aarch64-darwin.tar.zst"
       sha256 "df67efc05125552edc71c03e2541d919080d9f99b79f530178e01fb3c6565ad2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/gh-route-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/gh-route-0.4.0-x86_64-linux.tar.zst"
       sha256 "9d40c31f8c1770b67b9d2d02f831afaa192edce76c7316ec0e2e297acde07e8c"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/gh-route-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/gh-route-0.4.0-aarch64-linux.tar.zst"
       sha256 "fdac7de12af96f7416f6ddde2508aad447a16c211875cf4cd48590e96d77b1e1"
     end
   end

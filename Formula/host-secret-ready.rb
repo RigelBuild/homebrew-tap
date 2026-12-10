@@ -8,18 +8,18 @@ class HostSecretReady < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/host-secret-ready-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/host-secret-ready-0.4.0-aarch64-darwin.tar.zst"
       sha256 "2bcea952441a11253f59adefd8f4738dd641a24514dd01422ef1537e0dfb574d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/host-secret-ready-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/host-secret-ready-0.4.0-x86_64-linux.tar.zst"
       sha256 "cb5a05f363719c83e24cd6bdc4f8f951dc93e9724b1c18880d2a57295e2fe19d"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/host-secret-ready-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/host-secret-ready-0.4.0-aarch64-linux.tar.zst"
       sha256 "11a2c145f4d86f46611703b6eb2dad7e7b13a4e126bc6a8d2aebfbc3b377a33b"
     end
   end

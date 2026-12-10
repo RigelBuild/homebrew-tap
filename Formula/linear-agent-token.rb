@@ -8,18 +8,18 @@ class LinearAgentToken < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/linear-agent-token-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/linear-agent-token-0.1.0-aarch64-darwin.tar.zst"
       sha256 "3b111a12e20ce8063904f2a89052aca1985a1a480442a6e804fa905311d2001d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/linear-agent-token-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/linear-agent-token-0.1.0-x86_64-linux.tar.zst"
       sha256 "c41603be1249288c32ff4d73cb18e1fafbc8a9d3506fc4a3b7089a6d456ae7a1"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-276/linear-agent-token-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/linear-agent-token-0.1.0-aarch64-linux.tar.zst"
       sha256 "c773d818bec1bd379c4cb7a1c4c67dc229a7fbd96fe03cdb10432433b23322b9"
     end
   end
