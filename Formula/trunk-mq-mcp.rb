@@ -8,18 +8,18 @@ class TrunkMqMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/trunk-mq-mcp-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/trunk-mq-mcp-0.1.0-aarch64-darwin.tar.zst"
       sha256 "041a9171562440d329f4a73f8ac67dbcc41659815514e0bc95d9bfa8fb39287f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/trunk-mq-mcp-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/trunk-mq-mcp-0.1.0-x86_64-linux.tar.zst"
       sha256 "08e943d84c3698632e46259939134ef9e66f7785ced477199f0ecb956e815e7c"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-277/trunk-mq-mcp-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/trunk-mq-mcp-0.1.0-aarch64-linux.tar.zst"
       sha256 "29c2e597dde4b24b83bbed4dfcaaa95c46122ae68a595dcd338916853f455ed5"
     end
   end
