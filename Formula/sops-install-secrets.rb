@@ -8,18 +8,18 @@ class SopsInstallSecrets < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/sops-install-secrets-0.0.1-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/sops-install-secrets-0.0.1-aarch64-darwin.tar.zst"
       sha256 "a6b6fe634d4e0f4dee9902a9e1df3c04e2c44a03aaddbc53682cf4369b47bed5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/sops-install-secrets-0.0.1-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/sops-install-secrets-0.0.1-x86_64-linux.tar.zst"
       sha256 "acd5608d8cbd37dd463cc6ee5f5db56b9380aa06a4c6d42c556f0b0bdac676d6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/sops-install-secrets-0.0.1-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/sops-install-secrets-0.0.1-aarch64-linux.tar.zst"
       sha256 "d9bc41a183045e40c542f75a8df4e284e715a67488fd89d045cc152746ea450c"
     end
   end

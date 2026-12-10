@@ -8,18 +8,18 @@ class LonghornDrain < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/longhorn-drain-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/longhorn-drain-0.4.0-aarch64-darwin.tar.zst"
       sha256 "4eaa8f92bf3a3034461a1a4afd30731847e99f33be3e242e9ba9d775e8810bbc"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/longhorn-drain-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/longhorn-drain-0.4.0-x86_64-linux.tar.zst"
       sha256 "fd682198f65a712a857c83548631643b4ca55a8510443424f07f7b9e1fb26d35"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-272/longhorn-drain-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-273/longhorn-drain-0.4.0-aarch64-linux.tar.zst"
       sha256 "d65b21692d142a370c650235f644a87fb65c482f18279c19eef2bfed6cf6f5d9"
     end
   end
