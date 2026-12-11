@@ -8,18 +8,18 @@ class HostBaoSeal < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/host-bao-seal-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261211-279/host-bao-seal-0.4.0-aarch64-darwin.tar.zst"
       sha256 "7fd3505fdd28b0a3b5913fbe0725832019df012cc976cf9451d0041ac00573b2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/host-bao-seal-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261211-279/host-bao-seal-0.4.0-x86_64-linux.tar.zst"
       sha256 "1fe180984d3a5d2371f38a960f22ccb6ed6189caf403bba07c8211d969d4ed29"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261210-278/host-bao-seal-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261211-279/host-bao-seal-0.4.0-aarch64-linux.tar.zst"
       sha256 "77d72c0f58eb92b2d0baed5b20f3226167cf6302d9c18524f9502d80dd6c2ece"
     end
   end
