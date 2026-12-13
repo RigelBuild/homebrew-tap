@@ -8,19 +8,19 @@ class WaveSeatHolder < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-286/wave-seat-holder-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "41ceae62dfba322ee854f80f44462956faf46a77312dc842e2a22f8b1faf6d87"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-287/wave-seat-holder-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "3b9d9f9da22ca110cd9ad57accc476a305b72e50a6ae3174cf3409b85027c679"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-286/wave-seat-holder-0.4.0-x86_64-linux.tar.zst"
-      sha256 "a65b789dfc2d8f1dd7568affe06b77f516277f96a9cc8356f9224c45fbf8a161"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-287/wave-seat-holder-0.4.0-x86_64-linux.tar.zst"
+      sha256 "4a357d2b9ff115dd67c3ae80e98c86f5b4b8533a56ebd4a7b84af93bdf240005"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-286/wave-seat-holder-0.4.0-aarch64-linux.tar.zst"
-      sha256 "b74d40a98eaef1dbdad21d009fd0322b10f393c853afc70050fe1183dfcc3d3f"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261213-287/wave-seat-holder-0.4.0-aarch64-linux.tar.zst"
+      sha256 "029dfdef400295d3635961144a0c17b6efb1d27398022da1e0dc1d650722513d"
     end
   end
 
