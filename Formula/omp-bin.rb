@@ -8,19 +8,19 @@ class OmpBin < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261215-291/omp-bin-18.22.2-rigel.2-aarch64-darwin.tar.zst"
-      sha256 "aaa5e4a79bfba558827beb0eca78d8b2b01f693346e4a74575fb2a5831541dbe"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261216-292/omp-bin-18.22.2-rigel.2-aarch64-darwin.tar.zst"
+      sha256 "54249be16e55f2695b7abe6f66f5927a683a3de604f3815a91093ebbd8bfefe4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261215-291/omp-bin-18.22.2-rigel.2-x86_64-linux.tar.zst"
-      sha256 "d6dc522d6e4cab64b07514f77427eb1ce70603c6a223bfda8a4562236cb273b9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261216-292/omp-bin-18.22.2-rigel.2-x86_64-linux.tar.zst"
+      sha256 "1f7949a6454232e5f75be169055e58d44f5748c61ebdd286452de55dba8d31cc"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261215-291/omp-bin-18.22.2-rigel.2-aarch64-linux.tar.zst"
-      sha256 "724b2b7ec8abce9fa837a44476dff44d8dd22821a513a2f0c50a7d976c13ce6b"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261216-292/omp-bin-18.22.2-rigel.2-aarch64-linux.tar.zst"
+      sha256 "46bd54d1049f74d92c37804a3c32e991548d0b6520271b2434c2eb0e5561445e"
     end
   end
 
