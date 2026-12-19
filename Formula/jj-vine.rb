@@ -8,19 +8,19 @@ class JjVine < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-296/jj-vine-0.5.4-rigel.3-aarch64-darwin.tar.zst"
-      sha256 "e80cf71736ded1bb193f6e7c3b77f0c0d1edaaafee519bed75a85264368781d9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-297/jj-vine-0.5.4-rigel.3-aarch64-darwin.tar.zst"
+      sha256 "b3c6353ce2ef2ee42e10a377f4ee2f3e9bb6acd9c73e14f48d388c83a5d34d14"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-296/jj-vine-0.5.4-rigel.3-x86_64-linux.tar.zst"
-      sha256 "7de0f59fa2be11f9f34786c3e45eb5793d25c87a34508c78584b6dd223452222"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-297/jj-vine-0.5.4-rigel.3-x86_64-linux.tar.zst"
+      sha256 "3f70eb483863918a2ad45f5f2333f0740c2a926b458d9c95c7eb7356e0f79d59"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-296/jj-vine-0.5.4-rigel.3-aarch64-linux.tar.zst"
-      sha256 "8558cda56a8b0a6e54729327ddef2090cae0fe41de00e645d0588bfaac415320"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261219-297/jj-vine-0.5.4-rigel.3-aarch64-linux.tar.zst"
+      sha256 "8f86ea62b6ab0f80048251a7c07f565c2d8967497aac73069d3a249f5b1b179b"
     end
   end
 
