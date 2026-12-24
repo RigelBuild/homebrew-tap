@@ -8,18 +8,18 @@ class JjVine < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-353/jj-vine-0.5.4-rigel.3-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-354/jj-vine-0.5.4-rigel.3-aarch64-darwin.tar.zst"
       sha256 "b3c6353ce2ef2ee42e10a377f4ee2f3e9bb6acd9c73e14f48d388c83a5d34d14"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-353/jj-vine-0.5.4-rigel.3-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-354/jj-vine-0.5.4-rigel.3-x86_64-linux.tar.zst"
       sha256 "3f70eb483863918a2ad45f5f2333f0740c2a926b458d9c95c7eb7356e0f79d59"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-353/jj-vine-0.5.4-rigel.3-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261224-354/jj-vine-0.5.4-rigel.3-aarch64-linux.tar.zst"
       sha256 "8f86ea62b6ab0f80048251a7c07f565c2d8967497aac73069d3a249f5b1b179b"
     end
   end
