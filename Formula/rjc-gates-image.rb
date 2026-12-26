@@ -8,19 +8,19 @@ class RjcGatesImage < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/rjc-gates-image-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "0ee078621d2719ccca6a788c255742c102ea5754c7d866cb8433ae3ab3e02875"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/rjc-gates-image-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "7258bd31d293977d9d1cf0e5f51802b61587e9b89120e25eb2387afd7ee171fb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/rjc-gates-image-0.4.0-x86_64-linux.tar.zst"
-      sha256 "42a05f6de8e870dfae36febb44caaf5cf9a9b3295df50500388b334a1c2b9f4f"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/rjc-gates-image-0.4.0-x86_64-linux.tar.zst"
+      sha256 "82d0feaa89460520f69a6541b0c9298684ffb13776c30d8060248a03c89deac3"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/rjc-gates-image-0.4.0-aarch64-linux.tar.zst"
-      sha256 "e7a46151b21716d9cedf34677cb83486d50d3b161353643737b71e6829d9a65e"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/rjc-gates-image-0.4.0-aarch64-linux.tar.zst"
+      sha256 "86c71002cf7b13c087e56263a4b5847e48511e9bf002516092f2e0e0f47e4c1c"
     end
   end
 

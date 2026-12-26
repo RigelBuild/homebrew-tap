@@ -8,19 +8,19 @@ class OmpPool < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/omp-pool-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "9ef7331182bef2d04f298693e6ce8364921912bca8480b72683762f08f32a762"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/omp-pool-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "096cb9f8a15772079927788a62f831f374e96761eb10b9a9c00d003a69bc9bac"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/omp-pool-0.4.0-x86_64-linux.tar.zst"
-      sha256 "1f8f3570ed3f8670b6a636fbf1f8aad49f5b4a8f0ce8f566aae4c6df153b3014"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/omp-pool-0.4.0-x86_64-linux.tar.zst"
+      sha256 "35b32ae424497996796e12f98a3d2c7a833873834b75eb6c1a1993ff0099be5c"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/omp-pool-0.4.0-aarch64-linux.tar.zst"
-      sha256 "037807f009473c599a182d4a1c642f9d40e5245d08fc6a991c405680c271afeb"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/omp-pool-0.4.0-aarch64-linux.tar.zst"
+      sha256 "9bc747515f295ebab1e9c45650700a4e601bc3f3227cd53593fc004861f2b6d7"
     end
   end
 

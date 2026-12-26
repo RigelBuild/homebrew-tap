@@ -8,19 +8,19 @@ class CiQueue < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/ci-queue-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "4fcca0fe07531974d5108a7f78783494882342655a0c585dea5a2f35648feee2"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/ci-queue-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "ae41fd27fe62f935f7acf1b925246c31358d497a73c28f0dc4f244c4ff4e0b40"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/ci-queue-0.1.0-x86_64-linux.tar.zst"
-      sha256 "c6de301e33257673cba2f80704b90256a9634a4a7941401ee8c7b3bfcde5870b"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/ci-queue-0.1.0-x86_64-linux.tar.zst"
+      sha256 "281230c9f859857314184002edac8b8e1bc4bad1b58d4084c3d5a4931b861d7c"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/ci-queue-0.1.0-aarch64-linux.tar.zst"
-      sha256 "83d2e585c3c225b9595e90c30891ca218fddfccdbe5484dcabf4797076cbf808"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/ci-queue-0.1.0-aarch64-linux.tar.zst"
+      sha256 "d53a225950020d92a9e3c07bf39143a95a1e5854c9c117bb20a7ab6d2d5ca2f9"
     end
   end
 

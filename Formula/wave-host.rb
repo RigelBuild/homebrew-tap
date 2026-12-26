@@ -8,19 +8,19 @@ class WaveHost < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-host-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "17c884d370a97bc8dfd1bc715bbb2c9c0fe91d37a50be275e7410c0a545517e1"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-host-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "8738fbc0d0e5ee9e2a692ef5dca654195091ecfc3c0fec4104644bf1f7bd3281"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-host-0.4.0-x86_64-linux.tar.zst"
-      sha256 "2ffcc9598e7c75f71ccd5301d44adf47efa3eb63bd16610d34df37d7c3033c39"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-host-0.4.0-x86_64-linux.tar.zst"
+      sha256 "b3e5da340b6e14bae5436379694df4eef4f8833fbe1529ca05ea14988adaa4e9"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-host-0.4.0-aarch64-linux.tar.zst"
-      sha256 "7636f7f22403123a120e8d9ddf827fdc7ef0e3cd7c8c5266c1080e36565b374b"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-host-0.4.0-aarch64-linux.tar.zst"
+      sha256 "05492991d94d64f35eedd79cda26205288efb8bc0aff576f642fccb67661a715"
     end
   end
 

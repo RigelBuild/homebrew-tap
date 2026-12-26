@@ -8,19 +8,19 @@ class RedditFetch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/reddit-fetch-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "8c1a4e75e92bbb6858e9f68f0671ae18fef42901e045baff50ced46db3808fb6"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/reddit-fetch-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "60ca4d67960bc2bb712303591daa004cb92df1660056304d7800f8afca256fe6"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/reddit-fetch-0.4.0-x86_64-linux.tar.zst"
-      sha256 "eea3cdfa178e54b6a20b2a12eef560b4f8a61064ce2dc8d1ce4539321e27a850"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/reddit-fetch-0.4.0-x86_64-linux.tar.zst"
+      sha256 "7fda4d0048f1c7e1bc2273e2101d5cf39ece019ad581208c98e765e6b30c6cc2"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/reddit-fetch-0.4.0-aarch64-linux.tar.zst"
-      sha256 "1ef9f14175ff5512517b56c0048324e456aa3cb0cd55ff78d176fc9f2d7c5407"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/reddit-fetch-0.4.0-aarch64-linux.tar.zst"
+      sha256 "d4902a4f458b36eddc7418f65337ee0b162fd35f59f1464f2723b65aa8fad862"
     end
   end
 

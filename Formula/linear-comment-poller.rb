@@ -8,19 +8,19 @@ class LinearCommentPoller < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/linear-comment-poller-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "1f2f937e28d184584e7fc6806b2687170e6cc193740784fbc1ea7d5bfc77f740"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/linear-comment-poller-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "bdb3ccc93d999933b4d60bac3b9ab0766186c3a7b735333618cf35c83cf5ec5f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/linear-comment-poller-0.1.0-x86_64-linux.tar.zst"
-      sha256 "8ec618cf34b22c881261b577a47ec4f8331e1ed15f90603a37c7489db9e92a28"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/linear-comment-poller-0.1.0-x86_64-linux.tar.zst"
+      sha256 "0f93be207cdb975d3108d85cf131090eff184c24316458aea615b78476a513f3"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/linear-comment-poller-0.1.0-aarch64-linux.tar.zst"
-      sha256 "43775d8629419e4ecb468cad60f0df8cae5e8724eb907310ec041d55eb7126ec"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/linear-comment-poller-0.1.0-aarch64-linux.tar.zst"
+      sha256 "de769a33564794bee1fb66b6f7bb1d37449768727d894d6b7a26bce15c1fb10f"
     end
   end
 

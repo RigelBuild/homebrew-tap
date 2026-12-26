@@ -8,19 +8,19 @@ class WaveRecall < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-recall-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "844fc1917301ab4b4c019eff5add1aeab1521244d20462b6c22070c1e9589018"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-recall-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "7444a272aa17780df262575c76e7eb558eefdb35e0b60a81fe639a6382dab48c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-recall-0.4.0-x86_64-linux.tar.zst"
-      sha256 "64a0b92caf3eb113dadfb2ce9428c1e192f00e9779cd35f231c2ed33d41194e7"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-recall-0.4.0-x86_64-linux.tar.zst"
+      sha256 "5f820696096a7375a6072934310e4f8c921a4165969d7dc65aa1a77819f8cd04"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/wave-recall-0.4.0-aarch64-linux.tar.zst"
-      sha256 "1367ec5c1ff339504494b3667b199ca75053e6fc1deee81fc12772078d714385"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/wave-recall-0.4.0-aarch64-linux.tar.zst"
+      sha256 "4d0ce3cd4ee71ce4beb6ee7af51a49917f2ebf1e2cc1733d9f250adbde38bbae"
     end
   end
 

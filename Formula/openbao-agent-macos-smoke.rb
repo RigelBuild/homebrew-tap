@@ -8,19 +8,19 @@ class OpenbaoAgentMacosSmoke < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/openbao-agent-macos-smoke-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "eb26af8dd5d4d1b538d8bd6dfd5bd9d6b2600bd0ffcc438d8b38e26bf071decd"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/openbao-agent-macos-smoke-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "cec3f969293457fa20aee2e247e5f6a61d5a216c6d5e0ce1a3886620f7fdf67b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/openbao-agent-macos-smoke-0.1.0-x86_64-linux.tar.zst"
-      sha256 "6c336dabbfbcef40fe94147a5a117ba12d55ec91bd975333d0ebd2025237974d"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/openbao-agent-macos-smoke-0.1.0-x86_64-linux.tar.zst"
+      sha256 "dd3cda0b1bf0712a2672fa8e313d3f6662c803417ed89a34b3174509fa64a168"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/openbao-agent-macos-smoke-0.1.0-aarch64-linux.tar.zst"
-      sha256 "cac1bdc82c9b2941ad52359802250a90e53f5960bc5e0326414d7715ba40fe61"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/openbao-agent-macos-smoke-0.1.0-aarch64-linux.tar.zst"
+      sha256 "c28d6b72bbe18bd1c6820937c5a9290f3322e8047969d53609f6e6e774cafbc3"
     end
   end
 

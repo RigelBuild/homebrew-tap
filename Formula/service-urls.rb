@@ -8,19 +8,19 @@ class ServiceUrls < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/service-urls-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "d97f07a5d002e90c525a0b509e7ddcb334e4713708bbd03086aa7f7b95f13751"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/service-urls-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "3aa558ac9b1857b5545efb8ba5b1f175e1415de7d19f97e6df5fac3bd8f91d69"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/service-urls-0.4.0-x86_64-linux.tar.zst"
-      sha256 "28767f027ed0945ad15c6585560d39fcb6bcdd878a4bbb1714df0bc6e389edc3"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/service-urls-0.4.0-x86_64-linux.tar.zst"
+      sha256 "93117c5c809e972a3aa53735fa7f36cf0c563ad46e780d1e75802b125915a5c8"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/service-urls-0.4.0-aarch64-linux.tar.zst"
-      sha256 "92d2112c5539508171ea1d1989e95017506dc6f33e9c6e203af3358f2f2318c6"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/service-urls-0.4.0-aarch64-linux.tar.zst"
+      sha256 "f4ded43dcb8d96636d14ac1e6ce6346de2723b9043b79ceec3120215a312cb9e"
     end
   end
 

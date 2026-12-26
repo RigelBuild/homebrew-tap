@@ -8,19 +8,19 @@ class RunCd < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/run-cd-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "b4c7e4b18316ec85cd1bcc2cf00e90ba5129a906d3d251ded323971c3d6dd647"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/run-cd-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "7d52e3acc20f3b02455473d531dfbc40f354077f8fc0646d65c7075acc3379d4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/run-cd-0.1.0-x86_64-linux.tar.zst"
-      sha256 "9530f6872b34c9fbb42b77c6ebcbda3586cfb0629c153aec8cb6c031a1007483"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/run-cd-0.1.0-x86_64-linux.tar.zst"
+      sha256 "770991d749118f03820e74344515ff54e75587a06c76b5d5f4cdff71743283e3"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/run-cd-0.1.0-aarch64-linux.tar.zst"
-      sha256 "adeabb4d5f734041cbfa128cb5fac6f37336281e22dfaa6e19e3f2a1fa0c36d3"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/run-cd-0.1.0-aarch64-linux.tar.zst"
+      sha256 "051d0dfeca9d3edc2bf70ea5cfed5d8dc87beaf13a33e80944dd2f11e941b9f6"
     end
   end
 

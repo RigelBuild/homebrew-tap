@@ -8,19 +8,19 @@ class AlloyEventFeed < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/alloy-event-feed-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "76cf0cba8d0d8401639d84f3c048320c65af213156fa2795c9f10f208a4af49a"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/alloy-event-feed-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "0991b42a226e089ad8c428855b26222f623691eda16184419889c50b8f34ec3a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/alloy-event-feed-0.1.0-x86_64-linux.tar.zst"
-      sha256 "5c8fab51a80052511c6243c1ba2dcd34f8118390a66675e7edd654beb528cd2c"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/alloy-event-feed-0.1.0-x86_64-linux.tar.zst"
+      sha256 "8f3db96731e09cac7e01697e41cc33eef1a1bf2513930d799f5fbb76493720c8"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/alloy-event-feed-0.1.0-aarch64-linux.tar.zst"
-      sha256 "86ade0fa8ad6f6f4ca339095d3b1d1f286e6325220035e9c4425cfdf8935afa9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/alloy-event-feed-0.1.0-aarch64-linux.tar.zst"
+      sha256 "84d4d353e1ecd11d465910402f20df844bf2749a13e4bd12b2f6ccd3578ab809"
     end
   end
 

@@ -8,19 +8,19 @@ class FleetSwitch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/fleet-switch-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "5c7862e1007da30d3d8d86a7cc46f09a689db00279701aa381c6107aded83aa9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/fleet-switch-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "6031dc34cb3402ab8b10d29ca0585bcced15cfcd5f74b9acedfd0cf873f9c3bb"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/fleet-switch-0.4.0-x86_64-linux.tar.zst"
-      sha256 "59a7e313c5caec70b6d73f3e7dd950ad2564bfea8909797a9be0750a26f96d1d"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/fleet-switch-0.4.0-x86_64-linux.tar.zst"
+      sha256 "9f7d1f41a5ef9ac423c0c919de2463d252f8747f057e6f637d16a9ae5f129860"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-385/fleet-switch-0.4.0-aarch64-linux.tar.zst"
-      sha256 "4128f2a913394dbb79c3c87c07f293ae630159204f327ef34e8ff495e91c33fa"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-386/fleet-switch-0.4.0-aarch64-linux.tar.zst"
+      sha256 "c06f42fd9e83d604e65d9ff9c064565c0f4fe036d25f98ba6999ab16760957bc"
     end
   end
 
