@@ -8,18 +8,18 @@ class WaveSupervisorRelaunch < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-401/wave-supervisor-relaunch-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-402/wave-supervisor-relaunch-0.4.0-aarch64-darwin.tar.zst"
       sha256 "9876e9f4216abc2547d8116e758f87887d9fd50a9701d6de307c33b94d4aebb0"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-401/wave-supervisor-relaunch-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-402/wave-supervisor-relaunch-0.4.0-x86_64-linux.tar.zst"
       sha256 "5fd3d3d20f3951855aa7e7e6015995526f1dc68b407965b7cf1e6bbaa26788b6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-401/wave-supervisor-relaunch-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-402/wave-supervisor-relaunch-0.4.0-aarch64-linux.tar.zst"
       sha256 "166da7e74d12d79516903945d876bc35ca4747b6f0f9720051c74218b8d700a4"
     end
   end
