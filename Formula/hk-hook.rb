@@ -8,18 +8,18 @@ class HkHook < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/hk-hook-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-394/hk-hook-0.4.0-aarch64-darwin.tar.zst"
       sha256 "62355fcab9854254c9bd49acc2ac20c637008fd04a83258a86457be0cdff7fe8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/hk-hook-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-394/hk-hook-0.4.0-x86_64-linux.tar.zst"
       sha256 "eb841bbe2b4befc9624e5427bc7b2acf7c1d7793940b02c4066c68ff007699b3"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/hk-hook-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-394/hk-hook-0.4.0-aarch64-linux.tar.zst"
       sha256 "76eb2cc8d60d5f8d26a7cebdb87b63134e8cc9539df9ebaf36fec3b9dd4b2d2b"
     end
   end
