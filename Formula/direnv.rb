@@ -8,19 +8,19 @@ class Direnv < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-390/direnv-2.38.2-aarch64-darwin.tar.zst"
-      sha256 "fcaffd9af4e8f383469ce64495a3d524bd468b8dbaddffaff4b86f098b77e773"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/direnv-2.38.2-aarch64-darwin.tar.zst"
+      sha256 "9bfc369f860a66e2e434c7c99636fb16117b5d87950a97fb3ca4d7f0f236648e"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-390/direnv-2.38.2-x86_64-linux.tar.zst"
-      sha256 "a928a1aa06268182101e6be2c3ecbe0cf3fbaf047e7b04f0ecc33fb9c2c40707"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/direnv-2.38.2-x86_64-linux.tar.zst"
+      sha256 "1fd750ecc3da4126938709e3a533b50228754bcee2c2fb3da302a057c3ab8d51"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-390/direnv-2.38.2-aarch64-linux.tar.zst"
-      sha256 "e833c2bba994e765d4beae17a04843d87cbe0146a37a57305f44ac0a3b51b396"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261226-392/direnv-2.38.2-aarch64-linux.tar.zst"
+      sha256 "eeb51c331436ba6bdc90347fe7a7944a2f907ae960c5bb87838c7d120c275fa2"
     end
   end
 
