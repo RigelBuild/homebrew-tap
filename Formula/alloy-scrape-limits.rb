@@ -8,18 +8,18 @@ class AlloyScrapeLimits < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/alloy-scrape-limits-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/alloy-scrape-limits-0.1.0-aarch64-darwin.tar.zst"
       sha256 "3dccd48dd412b1245d795e2a03826b21aa9412d2b9c14e7d9dc9cecf31d1fe68"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/alloy-scrape-limits-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/alloy-scrape-limits-0.1.0-x86_64-linux.tar.zst"
       sha256 "5b7bb3dbb0d7cf600564b14df49cc0a9a65752548c2ad71888d86b336bad5871"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/alloy-scrape-limits-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/alloy-scrape-limits-0.1.0-aarch64-linux.tar.zst"
       sha256 "f0d0f33b47efffe6c6ac21e99c728c94e3577e50b01de1e9d2b6cf09946b862e"
     end
   end

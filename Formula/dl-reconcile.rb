@@ -8,18 +8,18 @@ class DlReconcile < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/dl-reconcile-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/dl-reconcile-0.4.0-aarch64-darwin.tar.zst"
       sha256 "caba10ceabf4c511c4449b5f960474cdaa7155e7f8e45b2471efe2e83d577f7a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/dl-reconcile-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/dl-reconcile-0.4.0-x86_64-linux.tar.zst"
       sha256 "49f250071c1ecb7bbb438496be25f18ac386e71ec38f7eb36267528fd9a9a085"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/dl-reconcile-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/dl-reconcile-0.4.0-aarch64-linux.tar.zst"
       sha256 "4a0e666939a9ad4c852f1221536844e64ddd6b14af77a51574e38adaf1fa6dd1"
     end
   end

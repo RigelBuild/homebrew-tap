@@ -8,18 +8,18 @@ class GetPrDiff < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/get-pr-diff-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/get-pr-diff-0.1.0-aarch64-darwin.tar.zst"
       sha256 "3185b6345abb87b905e700f53f6ae73c713e02fce8295a1a0f7ae59fa13a2c56"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/get-pr-diff-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/get-pr-diff-0.1.0-x86_64-linux.tar.zst"
       sha256 "86dc215b7b676c7c4ad2d93c22ef01831551013e1521b45d763fccfee25399cd"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-410/get-pr-diff-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261229-411/get-pr-diff-0.1.0-aarch64-linux.tar.zst"
       sha256 "2ecb2b8881d131cc325a696c056204e5e5ed77bf4b04edcb5f08731016337e7b"
     end
   end
