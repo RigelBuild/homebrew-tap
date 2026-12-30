@@ -8,19 +8,19 @@ class WoodpeckerAutoscaler < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-426/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-darwin.tar.zst"
-      sha256 "4b1b647936ce5c09ae35b2cf11659cff2454193169747d5c90c1a9adb7b1f40a"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-darwin.tar.zst"
+      sha256 "6aedc160ff8f03413f4adf5de091a22e4f4b0c5cf62470869fb0be4ff6bd070f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-426/woodpecker-autoscaler-1.5.0-rigel.5-x86_64-linux.tar.zst"
-      sha256 "c31b693ac3b34b942927f50d06d4c3f4654cfb621d26701ef51b1946cbea8337"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/woodpecker-autoscaler-1.5.0-rigel.5-x86_64-linux.tar.zst"
+      sha256 "15fb96b92848da1ce42ad1ae41898f8c23ba6a57da9df1a81f62265c4b2536c4"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-426/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-linux.tar.zst"
-      sha256 "e30665b227e46af686e4d5444d14c282f3bf058c5cd27771208f76442fa6bfad"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-linux.tar.zst"
+      sha256 "806398268d5730649dbf05d8be1fa44d7909c91678316e0dcd3b9668346acc35"
     end
   end
 
