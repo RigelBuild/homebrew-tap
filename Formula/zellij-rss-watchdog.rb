@@ -8,19 +8,19 @@ class ZellijRssWatchdog < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/zellij-rss-watchdog-0.1.0-aarch64-darwin.tar.zst"
-      sha256 "5dd898befcfaeff1fe5ee4738c7d9a96d8297d21ef86196e2471db4fe60e96d3"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/zellij-rss-watchdog-0.1.0-aarch64-darwin.tar.zst"
+      sha256 "2182aec6c104feb010d172666967b55e01fb9b9e02dc745ba4241bc301290910"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/zellij-rss-watchdog-0.1.0-x86_64-linux.tar.zst"
-      sha256 "9c666e537f9ec6f4e9409c1cc55566697597199ece145a184810e42cce4ef0f2"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/zellij-rss-watchdog-0.1.0-x86_64-linux.tar.zst"
+      sha256 "86e494828386b756bee231da7e0b84b5dfe7427ade4dd5260b2808857e663fbf"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/zellij-rss-watchdog-0.1.0-aarch64-linux.tar.zst"
-      sha256 "a37f0bb68f2fc2ab42091ee732bf0af1a02ba1dc7a39f3f82920462d15d0252e"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/zellij-rss-watchdog-0.1.0-aarch64-linux.tar.zst"
+      sha256 "dd102c62b8867ea16247935427024d57062543ebb86c4dbfa23a3cc47c367b4d"
     end
   end
 

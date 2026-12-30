@@ -8,18 +8,18 @@ class Rjc < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/rjc-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/rjc-0.1.0-aarch64-darwin.tar.zst"
       sha256 "e7724033d357b86fbd6f364ccda3fe48ed833924f09d1c3963338527fd64c9f2"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/rjc-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/rjc-0.1.0-x86_64-linux.tar.zst"
       sha256 "5043bd7347b85bd301391552b4effe59a3eee54c2dcdbeead1210e2468571ae5"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-430/rjc-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-431/rjc-0.1.0-aarch64-linux.tar.zst"
       sha256 "c3d08936292c7277764f89101dcfa4caa18af4ddc80514d7dfbca9f87e8a6603"
     end
   end
