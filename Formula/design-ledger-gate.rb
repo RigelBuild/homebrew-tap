@@ -8,18 +8,18 @@ class DesignLedgerGate < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/design-ledger-gate-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/design-ledger-gate-0.4.0-aarch64-darwin.tar.zst"
       sha256 "f686cc8ac0f6484c58b785ee6769d96bcede8f58dbfb8b8aff21837fc7b5cb85"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/design-ledger-gate-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/design-ledger-gate-0.4.0-x86_64-linux.tar.zst"
       sha256 "f77c10a7f272e7bb85edde26424abb67c3f7239d43d29f63616aad29f2ba3929"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/design-ledger-gate-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/design-ledger-gate-0.4.0-aarch64-linux.tar.zst"
       sha256 "cb60a7c025532129de8d426e3065e7b3634e887222163869acca8cb327a0de8b"
     end
   end

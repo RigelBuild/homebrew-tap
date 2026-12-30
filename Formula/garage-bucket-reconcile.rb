@@ -8,18 +8,18 @@ class GarageBucketReconcile < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/garage-bucket-reconcile-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/garage-bucket-reconcile-0.1.0-aarch64-darwin.tar.zst"
       sha256 "b8afd626e9053d845045b8c8d801dd3d5d7251baddb336094ea68fbfcab3cd46"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/garage-bucket-reconcile-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/garage-bucket-reconcile-0.1.0-x86_64-linux.tar.zst"
       sha256 "ecb81e2a2bcd8a4b3949bd3b49f0783e6fefdd500cb3f7b52e84b26d30a8f0a4"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/garage-bucket-reconcile-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/garage-bucket-reconcile-0.1.0-aarch64-linux.tar.zst"
       sha256 "868f8b121af89bdd39105d617647dec4d3fd87923a8845d15e219ca7bbcca983"
     end
   end

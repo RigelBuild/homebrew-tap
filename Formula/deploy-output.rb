@@ -8,18 +8,18 @@ class DeployOutput < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/deploy-output-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/deploy-output-0.1.0-aarch64-darwin.tar.zst"
       sha256 "60cb69111510df8b4ac13872bb646b9f6a14210af7c0421572655c205c27509a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/deploy-output-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/deploy-output-0.1.0-x86_64-linux.tar.zst"
       sha256 "eebd80721fe0531f32661780c115d546226b2e5f9054cb9bc3425cfeac25f54a"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-423/deploy-output-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-424/deploy-output-0.1.0-aarch64-linux.tar.zst"
       sha256 "a5082b6385acbc0d4b05ad0a13245e7bead8d406a34f63dd9a7df41c1fa7a638"
     end
   end
