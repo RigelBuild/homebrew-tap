@@ -8,18 +8,18 @@ class FilevaultUnlock < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/filevault-unlock-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/filevault-unlock-0.4.0-aarch64-darwin.tar.zst"
       sha256 "8f9b570aa41600225399b7a5c947df5930c895c5104121c5039fc580e24a6198"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/filevault-unlock-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/filevault-unlock-0.4.0-x86_64-linux.tar.zst"
       sha256 "79264e3f8c9719a16bb7980e0b7199f878f5059076a2cdcc1d613f242d627ba6"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/filevault-unlock-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/filevault-unlock-0.4.0-aarch64-linux.tar.zst"
       sha256 "660dfe8343a8764e8c771464c6529fc98309fb5c0fbd9d7cb0ec0035e4a3f5b9"
     end
   end

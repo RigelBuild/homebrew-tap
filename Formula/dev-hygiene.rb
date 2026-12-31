@@ -8,19 +8,19 @@ class DevHygiene < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/dev-hygiene-0.4.0-aarch64-darwin.tar.zst"
-      sha256 "fd5d5a673051ffbe8949473bd1cf2ccdb8e4cfbbff189fe5323e666a0624a022"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/dev-hygiene-0.4.0-aarch64-darwin.tar.zst"
+      sha256 "8bdaf8f336b55e415785f735bffc8f66f578b44af94067a600ec29b6e49cc292"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/dev-hygiene-0.4.0-x86_64-linux.tar.zst"
-      sha256 "565f9ef03babd50b106f14fb71bf9cd234445b7400cb5fad1ff887ebbf1f90ae"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/dev-hygiene-0.4.0-x86_64-linux.tar.zst"
+      sha256 "346919c963cec55af7320c4b0cbaf7808c4e6a42ed61b8826e36f07d87486457"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261230-437/dev-hygiene-0.4.0-aarch64-linux.tar.zst"
-      sha256 "9ebc219a17c80465fcfe49384e3ed9137700b83fcbcd804142cdf082a28cafa9"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-446/dev-hygiene-0.4.0-aarch64-linux.tar.zst"
+      sha256 "5d0d8ad2dbef96e7c021734ad9480123baecb454a1a63c5c88b3d51b40a73988"
     end
   end
 
