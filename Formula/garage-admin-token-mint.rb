@@ -8,18 +8,18 @@ class GarageAdminTokenMint < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/garage-admin-token-mint-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-459/garage-admin-token-mint-0.1.0-aarch64-darwin.tar.zst"
       sha256 "489c39847fa61c6eccf678026456e4b6c567501ee4f4038a4dee0402f4044257"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/garage-admin-token-mint-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-459/garage-admin-token-mint-0.1.0-x86_64-linux.tar.zst"
       sha256 "2d2a867dd90d81ab78b1e1079615ce0f28a04df458dea949d376215662d58747"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/garage-admin-token-mint-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-459/garage-admin-token-mint-0.1.0-aarch64-linux.tar.zst"
       sha256 "76607b17c3a067cf4e9fa98c11333cc16b3ad888e9f16a4253fae8d404afb102"
     end
   end
