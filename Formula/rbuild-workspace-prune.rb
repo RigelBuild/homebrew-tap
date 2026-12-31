@@ -8,18 +8,18 @@ class RbuildWorkspacePrune < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/rbuild-workspace-prune-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/rbuild-workspace-prune-0.4.0-aarch64-darwin.tar.zst"
       sha256 "ee91745444d22efd649d81b18440b60a6c231a6204fad6aed3766f4ac2f3370a"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/rbuild-workspace-prune-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/rbuild-workspace-prune-0.4.0-x86_64-linux.tar.zst"
       sha256 "6ca62827924570278a07130b523d7fe2e539cb3008b34dda4a60cd847897305d"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/rbuild-workspace-prune-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/rbuild-workspace-prune-0.4.0-aarch64-linux.tar.zst"
       sha256 "28cdabd188b6af7e588c1b1724ac265f946436bf9773d45420735a470dda026a"
     end
   end

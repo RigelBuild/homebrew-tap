@@ -8,18 +8,18 @@ class LinearAcceptance < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/linear-acceptance-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/linear-acceptance-0.4.0-aarch64-darwin.tar.zst"
       sha256 "9122f357b67ec69954dfede0d6e941431fc3bbae34f31cec17bd90be693998df"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/linear-acceptance-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/linear-acceptance-0.4.0-x86_64-linux.tar.zst"
       sha256 "5b3cb1127a98986e119262b34e1fa7fb07461612ba85814a6fb77ed482a9b435"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-456/linear-acceptance-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-458/linear-acceptance-0.4.0-aarch64-linux.tar.zst"
       sha256 "1f20e4f04515c23e186ff484a66663d3bade94ed12d71ac3f060cd6c6222bcff"
     end
   end
