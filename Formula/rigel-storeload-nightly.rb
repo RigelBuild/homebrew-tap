@@ -8,18 +8,18 @@ class RigelStoreloadNightly < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/rigel-storeload-nightly-0.4.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/rigel-storeload-nightly-0.4.0-aarch64-darwin.tar.zst"
       sha256 "c225c59c7bc57ef5955912f99499ab4cef23d69d59005fd3ee4c30a543c1145b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/rigel-storeload-nightly-0.4.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/rigel-storeload-nightly-0.4.0-x86_64-linux.tar.zst"
       sha256 "6a61ba41377361e1b5b8cecdda31f1421ad07e92a7e532cf66b3fce1de145d02"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/rigel-storeload-nightly-0.4.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/rigel-storeload-nightly-0.4.0-aarch64-linux.tar.zst"
       sha256 "cd45f22d7ac8655d984d9f1b670a7ed30d0ca3f27de3180f888300d7e0386bc7"
     end
   end

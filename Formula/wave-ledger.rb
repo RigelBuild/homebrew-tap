@@ -8,18 +8,18 @@ class WaveLedger < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/wave-ledger-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/wave-ledger-0.1.0-aarch64-darwin.tar.zst"
       sha256 "87da7b4465cdd82ad2118cd29b409f4266b9f7e32faf45eb99cfa89452a4a1f7"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/wave-ledger-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/wave-ledger-0.1.0-x86_64-linux.tar.zst"
       sha256 "68d8cb62c6a2bc85a85bf895f9fad3160dea52dbe3247f9f25d6372181817f58"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-453/wave-ledger-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20261231-454/wave-ledger-0.1.0-aarch64-linux.tar.zst"
       sha256 "52b9c95899f6aae930464d1feb3f1e6be177095df7258144762b265e1c565ab2"
     end
   end
