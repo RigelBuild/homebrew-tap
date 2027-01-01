@@ -8,18 +8,18 @@ class Akiflow < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-461/akiflow-0.1.0-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-469/akiflow-0.1.0-aarch64-darwin.tar.zst"
       sha256 "17b35103b7f040f6dd416db5708a33dd7f551a6bc03ad7f3e444723764f4beb4"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-461/akiflow-0.1.0-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-469/akiflow-0.1.0-x86_64-linux.tar.zst"
       sha256 "3119f49ebc4987836201157ae4ee3d4b5097e2c642f0e672400374fe68a34593"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-461/akiflow-0.1.0-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-469/akiflow-0.1.0-aarch64-linux.tar.zst"
       sha256 "96278801ed3b0cbcad10c989022da4ff30f461c4ab34b3c382e965bc5965e17f"
     end
   end
