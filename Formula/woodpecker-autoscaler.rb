@@ -8,18 +8,18 @@ class WoodpeckerAutoscaler < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-473/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-darwin.tar.zst"
       sha256 "806a0de3bd7a648380d28df71abcaf81f46c92859d67c009661187c1f4004a7c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-autoscaler-1.5.0-rigel.5-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-473/woodpecker-autoscaler-1.5.0-rigel.5-x86_64-linux.tar.zst"
       sha256 "ae1407f1dc5d25cd51d761dfac4bc7adcd69d43e61d5c6347940e59076ee7761"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-473/woodpecker-autoscaler-1.5.0-rigel.5-aarch64-linux.tar.zst"
       sha256 "fccc68cd7696e0177a09d96c0059fe8dcf4b7ef2d78f102e8b7cb6f191ede432"
     end
   end
