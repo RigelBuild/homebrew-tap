@@ -8,18 +8,18 @@ class WoodpeckerAgent < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-471/woodpecker-agent-3.17.0-rigel.27-aarch64-darwin.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-agent-3.17.0-rigel.27-aarch64-darwin.tar.zst"
       sha256 "c244d386920c97795f46f2a44e538f8e34cc617fdf5ff1244e96627e843c295c"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-471/woodpecker-agent-3.17.0-rigel.27-x86_64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-agent-3.17.0-rigel.27-x86_64-linux.tar.zst"
       sha256 "007542baa19f473835072f306b00bcb2ffca0387da7d59e05d0f58a1a5aa939a"
     end
     on_arm do
-      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270101-471/woodpecker-agent-3.17.0-rigel.27-aarch64-linux.tar.zst"
+      url "https://github.com/RigelBuild/nebula/releases/download/nebula-20270102-472/woodpecker-agent-3.17.0-rigel.27-aarch64-linux.tar.zst"
       sha256 "39cdb0c2f9e4d5aca33b75b702d998cae2ec87c352bc10fe01846ff2f40eb85c"
     end
   end
